@@ -1,0 +1,7 @@
+{
+  "name": "CopperCheck",
+  "description": "A calm, mobile-first tracker for managing daily copper intake for Wilson’s disease using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
